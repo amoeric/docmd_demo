@@ -2,6 +2,7 @@
 title: "Rails 8 中 accepts_nested_attributes_for 無法正常運作的解決方案"
 date: 2025-08-27 11:00 +0800
 tags: [rails, rails-8, accepts-nested-attributes-for, params-except]
+roles: [admin]
 ---
 
 ## 問題描述

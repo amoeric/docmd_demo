@@ -8,12 +8,12 @@ tags: [rails, font-awesome]
 {: .message }
 
 1.首先透過 `yarn` 安裝
-{% highlight ruby %}
+```ruby
 yarn add @fortawesome/fontawesome-free
 {% endhighlight %}
 
 2.再匯入 `application.scss`（也可以另外建立`font-awesome.scss`再額外`import`）
-{% highlight ruby %}
+```ruby
 #application.scss
 $fa-font-path: '@fortawesome/fontawesome-free/webfonts';
 @import '@fortawesome/fontawesome-free/scss/fontawesome';
@@ -24,12 +24,12 @@ $fa-font-path: '@fortawesome/fontawesome-free/webfonts';
 {% endhighlight %}
 
 3.再修改 `application.js`
-{% highlight ruby %}
+```ruby
 import "@fortawesome/fontawesome-free/js/all";
 {% endhighlight %}
 4.搞定
 
-{% highlight ruby %}
+```ruby
 <i class="fab fa-bootstrap"></i>
 {% endhighlight %}
 

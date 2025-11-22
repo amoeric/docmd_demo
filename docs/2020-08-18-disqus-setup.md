@@ -31,7 +31,7 @@ comments: true
 
  2.去[disqus 官網][disqus-home] 註冊會員，照官網流程做的話程式應該會像下面這樣，只要把程式碼貼在要實現的 layout 上即可
 
-{% highlight ruby %}
+```ruby
   # % if page.comments %
     <div id="disqus_thread"></div>
     <script>

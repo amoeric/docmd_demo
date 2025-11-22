@@ -2,6 +2,7 @@
 title: "Rails 8 Solid Queue 安裝與設定完整指南"
 date: 2025-08-25 10:00 +0800
 tags: [rails, rails-8, solid-queue, background-jobs, active-job]
+roles: [admin]
 ---
 
 ## 概述

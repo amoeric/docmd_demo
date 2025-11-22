@@ -69,3 +69,4 @@ end
 
 gem "docmd", path: "../docmd"
 gem "rolify"
+gem "pundit"

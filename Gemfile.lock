@@ -435,6 +435,7 @@ DEPENDENCIES
   pg (~> 1.1)
   propshaft
   puma (>= 5.0)
+  pundit
   rails (~> 8.1.1)
   rolify
   rubocop-rails-omakase

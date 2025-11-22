@@ -26,7 +26,13 @@
   </head>
 
   <body>
-    <main class="container mx-auto mt-28 px-5 flex">
+    <!-- Fixed Header with Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 flex justify-center items-center h-16 px-4 bg-white/80 backdrop-blur-md border-b border-neutral-200 dark:bg-neutral-800/80 dark:border-neutral-700">
+      <%= render "shared/navbar" %>
+    </header>
+
+    <!-- Main Content with top padding to account for fixed header -->
+    <main class="container mx-auto mt-24 px-5 flex">
       <%= yield %>
     </main>
   </body>

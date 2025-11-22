@@ -68,3 +68,4 @@ group :test do
 end
 
 gem "docmd", path: "../docmd"
+gem "rolify"

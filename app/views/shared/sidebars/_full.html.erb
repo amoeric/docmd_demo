@@ -1,0 +1,132 @@
+<div class="h-full w-48 overflow-x-clip overflow-y-auto bg-white text-clip whitespace-nowrap dark:bg-neutral-950" data-sidebar-target="desktopContent">
+  <!-- Shared Sidebar Content Template -->
+  <template data-sidebar-target="contentTemplate">
+    <nav class="min-h-[600px] relative flex h-full w-full flex-1 flex-col overflow-y-auto select-none">
+    <div class="sticky top-0 z-30 bg-white dark:bg-neutral-950">
+      <div class="px-1.5 sm:px-2">
+        <div class="flex h-13 items-center justify-between">
+          <div class="flex">
+            <button class="flex size-10 cursor-w-resize items-center justify-center rounded-lg text-neutral-500 hover:bg-neutral-100 focus:outline-none focus-visible:bg-neutral-100 disabled:opacity-50 sm:size-9 dark:text-neutral-400 hover:text-neutral-700 dark:hover:text-neutral-100 dark:hover:bg-neutral-800 focus-visible:dark:bg-neutral-800" aria-expanded="true" aria-label="Close sidebar" data-state="closed" data-action="click->sidebar#close">
+              <svg xmlns="http://www.w3.org/2000/svg" class="size-4 sm:size-4.5" width="18" height="18" viewBox="0 0 18 18"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke="currentColor"><line x1="11.75" y1="2.75" x2="11.75" y2="15.25"></line><polyline points="7.75 6.5 5.25 9 7.75 11.5"></polyline><rect x="1.75" y="2.75" width="14.5" height="12.5" rx="2" ry="2"></rect></g></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="relative p-1.5 last:mb-5 sm:p-2">
+      <a href="#" aria-label="首頁" class="group w-full flex items-center justify-between gap-2 rounded-md px-2 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+        <div class="flex min-w-0 items-center gap-1.5">
+          <div class="flex items-center justify-center group-disabled:opacity-50 group-data-disabled:opacity-50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="size-4 sm:size-4.5" width="18" height="18" viewBox="0 0 18 18"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke="currentColor"><path d="M14.855 5.95L9.605 1.96C9.247 1.688 8.752 1.688 8.395 1.96L3.145 5.95C2.896 6.139 2.75 6.434 2.75 6.747V14.251C2.75 15.356 3.645 16.251 4.75 16.251H7.25V12.251C7.25 11.699 7.698 11.251 8.25 11.251H9.75C10.302 11.251 10.75 11.699 10.75 12.251V16.251H13.25C14.355 16.251 15.25 15.356 15.25 14.251V6.746C15.25 6.433 15.104 6.14 14.855 5.95Z"></path></g></svg>
+          </div>
+          <div class="flex min-w-0 grow items-center gap-2.5 group-data-no-contents-gap:gap-0">
+            <div class="truncate">首頁</div>
+          </div>
+        </div>
+      </a>
+      <a href="#" aria-label="用戶" title="用戶" class="group w-full flex items-center justify-between gap-2 rounded-md px-2 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+        <div class="flex min-w-0 items-center gap-1.5">
+          <div class="flex items-center justify-center group-disabled:opacity-50 group-data-disabled:opacity-50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="size-4 sm:size-4.5" width="18" height="18" viewBox="0 0 18 18"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke="currentColor"><circle cx="9" cy="4.5" r="2.75"></circle><path d="M13.762,15.516c.86-.271,1.312-1.221,.947-2.045-.97-2.191-3.159-3.721-5.709-3.721s-4.739,1.53-5.709,3.721c-.365,.825,.087,1.774,.947,2.045,1.225,.386,2.846,.734,4.762,.734s3.537-.348,4.762-.734Z"></path></g></svg>
+          </div>
+          <div class="flex min-w-0 grow items-center gap-2.5 group-data-no-contents-gap:gap-0">
+            <div class="truncate">用戶</div>
+          </div>
+        </div>
+      </a>
+      <a href="#" aria-label="聯絡人" class="group w-full flex items-center justify-between gap-2 rounded-md px-2 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+        <div class="flex min-w-0 items-center gap-1.5">
+          <div class="flex items-center justify-center group-disabled:opacity-50 group-data-disabled:opacity-50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="size-4 sm:size-4.5" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+          </div>
+          <div class="flex min-w-0 grow items-center gap-2.5 group-data-no-contents-gap:gap-0">
+            <div class="truncate">聯絡人</div>
+          </div>
+        </div>
+      </a>
+      <a href="#" aria-label="設定" class="group w-full flex items-center justify-between gap-2 rounded-md px-2 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+        <div class="flex min-w-0 items-center gap-1.5">
+          <div class="flex items-center justify-center group-disabled:opacity-50 group-data-disabled:opacity-50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="size-4 sm:size-4.5" width="18" height="18" viewBox="0 0 18 18"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke="currentColor"><path d="M7.99707 11.25L9.60605 12.75L13.0031 8.25"></path> <path d="M13.75 5.25H7.25C6.145 5.25 5.25 6.145 5.25 7.25V13.75C5.25 14.855 6.145 15.75 7.25 15.75H13.75C14.855 15.75 15.75 14.855 15.75 13.75V7.25C15.75 6.145 14.855 5.25 13.75 5.25Z"></path> <path d="M12.4012 2.74996C12.0022 2.06146 11.2151 1.64841 10.38 1.77291L3.45602 2.80196C2.36402 2.96386 1.61003 3.98093 1.77203 5.07393L2.75002 11.6547"></path></g></svg>
+          </div>
+          <div class="flex min-w-0 grow items-center gap-2.5 group-data-no-contents-gap:gap-0">
+            <div class="truncate">設定</div>
+          </div>
+        </div>
+      </a>
+    </aside>
+    <details class="group/options mb-4 px-1.5 sm:px-2" open>
+      <summary class="flex cursor-pointer list-none items-center gap-2 rounded-md px-2 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden [&::-webkit-details-marker]:hidden dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50" data-no-hover-bg="true" data-no-contents-gap="true">
+        <div class="flex w-full items-center justify-start gap-1 text-neutral-500 dark:text-neutral-400">
+          <h2>訊息中心</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" class="size-2.5 opacity-0 transition-all duration-200 group-hover/options:opacity-100 group-open/options:rotate-90"width="12" height="12" viewBox="0 0 12 12"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke="currentColor"><polyline points="4.25 10.25 8.5 6 4.25 1.75"></polyline></g></svg>
+        </div>
+      </summary>
+      <div>
+        <div class="w-full group relative flex items-center">
+          <a href="#" class="w-full flex items-center justify-between gap-2 rounded-md pl-2 pr-9 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+            <div class="flex min-w-0 items-center gap-1.5">
+              <div class="flex items-center justify-center group-disabled:opacity-50 group-data-disabled:opacity-50">
+                <svg xmlns="http://www.w3.org/2000/svg" class="size-4 sm:size-4.5" width="18" height="18" viewBox="0 0 18 18"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke="currentColor"><path d="M14.855 5.95L9.605 1.96C9.247 1.688 8.752 1.688 8.395 1.96L3.145 5.95C2.896 6.139 2.75 6.434 2.75 6.747V14.251C2.75 15.356 3.645 16.251 4.75 16.251H7.25V12.251C7.25 11.699 7.698 11.251 8.25 11.251H9.75C10.302 11.251 10.75 11.699 10.75 12.251V16.251H13.25C14.355 16.251 15.25 15.356 15.25 14.251V6.746C15.25 6.433 15.104 6.14 14.855 5.95Z"></path></g></svg>
+              </div>
+              <div class="flex min-w-0 grow items-center gap-2.5 group-data-no-contents-gap:gap-0">
+                <div class="truncate">首頁</div>
+              </div>
+            </div>
+            <!-- <div class="mr-auto text-xs text-neutral-500 dark:text-neutral-400">12</div> -->
+          </a>
+        </div>
+      </div>
+    </details>
+    <!-- <details class="group/options mb-4 px-1.5 sm:px-2" open>
+      <summary class="flex cursor-pointer list-none items-center gap-2 rounded-md px-2 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden [&::-webkit-details-marker]:hidden dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+        <div class="flex w-full items-center justify-start gap-1 text-neutral-500 dark:text-neutral-400">
+          <h2>Recent Deals</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" class="size-2.5 opacity-0 transition-all duration-200 group-hover/options:opacity-100 group-open/options:rotate-90" width="12" height="12" viewBox="0 0 12 12"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke="currentColor"><polyline points="4.25 10.25 8.5 6 4.25 1.75"></polyline></g></svg>
+        </div>
+      </summary>
+      <div>
+        <div class="w-full group relative flex items-center">
+          <a href="javascript:void(0)" class="w-full flex items-center justify-between gap-2 rounded-md pl-2 pr-9 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+            <div class="flex min-w-0 items-center gap-1.5">
+              <div class="flex min-w-0 grow items-center gap-2.5 group-data-no-contents-gap:gap-0">
+                <div class="truncate">Acme Corp - Enterprise Plan</div>
+              </div>
+            </div>
+            <div class="mr-auto text-xs text-neutral-500 dark:text-neutral-400">$45k</div>
+          </a>
+          <button class="absolute right-0 hidden group-hover:flex size-8 rounded-md items-center justify-center text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="size-4" width="12" height="12" viewBox="0 0 12 12"><g fill="currentColor"><circle cx="6" cy="6" r="1" stroke-width="0"></circle><circle cx="2" cy="6" r="1" stroke-width="0"></circle><circle cx="10" cy="6" r="1" stroke-width="0"></circle></g></svg>
+          </button>
+        </div>
+        <div class="w-full group relative flex items-center">
+          <a href="javascript:void(0)" class="w-full flex items-center justify-between gap-2 rounded-md pl-2 pr-9 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+            <div class="flex min-w-0 items-center gap-1.5">
+              <div class="flex min-w-0 grow items-center gap-2.5 group-data-no-contents-gap:gap-0">
+                <div class="truncate">TechStart Inc - Starter Package</div>
+              </div>
+            </div>
+            <div class="mr-auto text-xs text-neutral-500 dark:text-neutral-400">$12k</div>
+          </a>
+          <button class="absolute right-0 hidden group-hover:flex size-8 rounded-md items-center justify-center text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="size-4" width="12" height="12" viewBox="0 0 12 12"><g fill="currentColor"><circle cx="6" cy="6" r="1" stroke-width="0"></circle><circle cx="2" cy="6" r="1" stroke-width="0"></circle><circle cx="10" cy="6" r="1" stroke-width="0"></circle></g></svg>
+          </button>
+        </div>
+        <div class="w-full group relative flex items-center">
+          <a href="javascript:void(0)" class="w-full flex items-center justify-between gap-2 rounded-md pl-2 pr-9 py-1.5 text-left text-sm text-neutral-700 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:text-neutral-100 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+            <div class="flex min-w-0 items-center gap-1.5">
+              <div class="flex min-w-0 grow items-center gap-2.5 group-data-no-contents-gap:gap-0">
+                <div class="truncate">Global Solutions - Consulting</div>
+              </div>
+            </div>
+            <div class="mr-auto text-xs text-neutral-500 dark:text-neutral-400">$28k</div>
+          </a>
+          <button class="absolute right-0 hidden group-hover:flex size-8 rounded-md items-center justify-center text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 focus-visible:bg-neutral-100 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:hover:bg-neutral-700/50 dark:focus-visible:bg-neutral-700/50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="size-4" width="12" height="12" viewBox="0 0 12 12"><g fill="currentColor"><circle cx="6" cy="6" r="1" stroke-width="0"></circle><circle cx="2" cy="6" r="1" stroke-width="0"></circle><circle cx="10" cy="6" r="1" stroke-width="0"></circle></g></svg>
+          </button>
+        </div>
+      </div>
+    </details> -->
+  </nav>
+  </template>
+</div>

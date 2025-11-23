@@ -1,0 +1,33 @@
+<%# Automatically trigger toast notifications from Rails flash messages %>
+<% if flash[:toast].present? %>
+  <% toast_data = flash[:toast].is_a?(Hash) ? flash[:toast].with_indifferent_access : {} %>
+  <script>
+    document.addEventListener('turbo:load', function() {
+      toast('<%= j toast_data[:message] %>', {
+        type: '<%= toast_data[:type] || "default" %>',
+        description: '<%= j toast_data[:description].to_s %>'
+      });
+    }, { once: true });
+  </script>
+<% end %>
+
+
+<% if notice.present? %>
+  <script>
+    document.addEventListener('turbo:load', function() {
+      toast('<%= j notice %>', {
+        type: 'success'
+      });
+    }, { once: true });
+  </script>
+<% end %>
+
+<% if alert.present? %>
+  <script>
+    document.addEventListener('turbo:load', function() {
+      toast('<%= j alert %>', {
+        type: 'error'
+      });
+    }, { once: true });
+  </script>
+<% end %>

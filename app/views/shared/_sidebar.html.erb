@@ -1,0 +1,24 @@
+<div class="w-full min-w-[1024px] flex flex-1" data-controller="sidebar" data-sidebar-storage-key-value="fancySidebar">
+  <!-- Mobile Sidebar Overlay -->
+  <div class="absolute inset-0 z-50 md:hidden hidden" data-sidebar-target="mobileSidebar">
+    <!-- Backdrop -->
+    <div class="absolute inset-0 bg-black/50 transition-opacity duration-300" data-sidebar-target="mobileBackdrop" data-action="click->sidebar#closeMobile"></div>
+
+    <!-- Sidebar Panel -->
+    <div class="absolute inset-y-0 left-0 w-64 bg-white dark:bg-neutral-950 shadow-xl border-r border-neutral-200 dark:border-neutral-800 transition-transform duration-300 ease-out" data-sidebar-target="mobilePanel">
+      <div data-sidebar-target="sharedContent"></div>
+    </div>
+  </div>
+
+  <!-- Desktop Sidebar -->
+  <details class="w-13 open:w-48 group/sidebar relative z-20 h-full shrink-0 overflow-hidden bg-white max-md:hidden motion-safe:transition-all motion-safe:duration-300 dark:bg-neutral-950" data-sidebar-target="desktopSidebar">
+    <!-- Tiny Sidebar (shown when closed) -->
+    <%= render "shared/sidebars/tiny" %>
+
+    <!-- Full Sidebar (shown when open) -->
+    <%= render "shared/sidebars/full" %>
+  </details>
+
+  <!-- Main Content Area -->
+  <%= yield %>
+</div>
